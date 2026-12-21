@@ -53,7 +53,7 @@ defaults:
 env:
   UPSTREAM_URL: https://github.com/futo-org/android-keyboard.git
   BRANCH: master
-  FLAVOR: Unstable # Unstable | Stable | Playstore
+  FLAVOR: Stable # Unstable | Stable | Playstore
 
 jobs:
   sync:
